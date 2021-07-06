@@ -24,8 +24,8 @@
 - Matt Thompson
 
 ## After meeting comments:
--  Thanks for all of you to come to yet another zoom meeting.  There will be another meeting August 3, 2021 at 9 am Central (GMT-5) 
-- See for zoom link.
+- Thanks for all of you to come to yet another zoom meeting.  There will be another meeting August 3, 2021 at 9 am Central (GMT-5) 
+- See for [Lmod Wiki Home Page](https://github.com/TACC/Lmod/wiki) zoom link.
 
 ## avail
 
