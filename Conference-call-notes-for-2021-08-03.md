@@ -1,1 +1,1 @@
-Please go to HACKMD.io to update the agenda at: https://hackmd.io/_dL67AweTA6hQoDU9KrY3w
+Please go to HACKMD.io if you wish to update the agenda at: https://hackmd.io/_dL67AweTA6hQoDU9KrY3w
