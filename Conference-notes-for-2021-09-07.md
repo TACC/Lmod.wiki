@@ -1,0 +1,1 @@
+The Agenda for the Sept 07, 2021 meeting can be found here: https://hackmd.io/TD5-AYg2Qve6F_ClwCqFAg?both
