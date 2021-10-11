@@ -12,7 +12,6 @@
 - Shelly Johnson (Univ. of Michigan, US)
 - Bennet Fauber (Univ. of Michigan, US)
 - Mikael Öhman (Chalmers University of Technology, Sweden)
-- Bill Barth
 
 ## Notes
 
