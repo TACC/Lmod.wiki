@@ -16,7 +16,7 @@
 - slides available at https://github.com/TACC/Lmod/blob/master/my_docs/22/lmod_zoom_mtg_2022_03_01/presentation.pdf
 - test shown in slide 12 is essentially a template for Lmod tests
 - `--rtesting` is actual `--regressiontesting` (was shortened to fit on slide)
-- line length is controlled when running with `--regressiontesting`, to avoid that line wrapping messes up the diffing of outputs done by `tm`
+- line length is controlled when running with `--regression_testing`, to avoid that line wrapping messes up the diffing of outputs done by `tm`
 
 ## Discussion on issue #560
 
