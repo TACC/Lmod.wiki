@@ -1,6 +1,6 @@
 Welcome to the Lmod wiki!
 
-Lmod monthly meeting are held the 1st Tuesday of the month at 14:30 UTC (9:30am Central)
+Lmod monthly meeting are held the 1st Tuesday of the month at 9:30 am US Central (14:30 UTC Mid March to Early Novemeber, then 15:30 UTC Early November to mid-March)
 
 The zoom link is: 
 https://utexas.zoom.us/j/2714596735
