@@ -4,8 +4,9 @@ Lmod monthly meeting are usually held the 1st Tuesday of the month at 9:30 am US
 
 Next Meetings:
 
-    Feb. 14, 2023
-    Mar.  7, 2023
+    April 4th, 2023  9:30 US Central (14:30 UTC)
+  
+    No meeting in May, 2023
 
 
 See Agenda link on the right side of this page to see what is being discussed at the next meeting.
