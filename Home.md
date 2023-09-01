@@ -4,10 +4,10 @@ Lmod monthly meeting are usually held the 1st Tuesday of the month at 9:30 am US
 
 Next Meetings:
 
-    August 1, 2023
+    September 5, 2023
 
 
 See Agenda link on the right side of this page to see what is being discussed at the next meeting.
 
 The zoom link is: 
-https://utexas.zoom.us/j/2714596735
+https://utexas.zoom.us/my/mcawood
