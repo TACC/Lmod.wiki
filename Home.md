@@ -1,6 +1,6 @@
 Welcome to the Lmod wiki!
 
-Lmod monthly meeting are usually held the 1st Tuesday of the month at 9:30 am US Central (14:30 UTC Mid March to Early Novemeber, then 15:30 UTC Early November to mid-March)
+Lmod monthly meeting are usually held the 1st Tuesday of the month at 9:30 am US Central (14:30 UTC Mid March to Early November, then 15:30 UTC Early November to mid-March)
 
 Next Meetings:
 
