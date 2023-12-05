@@ -1,6 +1,6 @@
 # Agenda Lmod Zoom Mtg Dec 5, 2023
 
-## Addendees
+## Attendees
 - Matthew Cawood (TACC)
 - Robert McLay (TACC)
 - Kenneth Hoste (UGent)
