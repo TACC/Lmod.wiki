@@ -2,12 +2,14 @@ Welcome to the Lmod wiki!
 
 Lmod monthly meeting are usually held the 1st Tuesday of the month at 9:30 am US Central (14:30 UTC Mid March to Early November, then 15:30 UTC Early November to mid-March)
 
-Next Meetings:
+Next Meeting:
 
-    June 4th, 2024
+    August 6th, 2024
 
 
 See Agenda link on the right side of this page to see what is being discussed at the next meeting.
 
-The zoom link is: 
-https://utexas.zoom.us/my/mcawood
+The zoom link is:
+
+https://utexas.zoom.us/j/2714596735
+
