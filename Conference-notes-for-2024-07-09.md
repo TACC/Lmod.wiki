@@ -32,4 +32,6 @@
 - Will look at requests for different ways to mark hidden modules.
 - Release of Lmod 8.7.44
 
+- Robert described working on Lmod Design doc.  Fotis recommended using https://gitlab.com/gitlab-org/gitlab/-/issues/241744 for better diagrams.
+
 ## Next Meeting August 6th at 9:30 Central (14:30 UTC)
