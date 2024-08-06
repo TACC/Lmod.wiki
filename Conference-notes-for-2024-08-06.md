@@ -68,10 +68,15 @@ snake/2.0
   - User want to use envsubst from gettext package
   - Requested user create a PR showing what they want.
 - We will be merging all these issue branches in to the main branch and releasing Lmod 8.7.48
-- Discussed during meeting:  Try running the following to see what Lmod is producing.
+## Discussed during meeting:  
+- Try running the following to see what Lmod is producing.
 ```
 $ $LMOD_CMD shell load moduleName > exec.sh
 ```
+- the spider cache generation doesn't work with Cray Module Layout.  Site plans to generate their own spiderT.lua files
+- Some issues were brought up:
+  - is_loaded wasn't working as intended -> requested bug report.  Consider using depends_on()
+  - unsetting of alias didn't seem to work -> requested bug roport
 
 ## Next meeting: Sept. 10th at 9:30 U.S. Central (14:30 UTC)
 
