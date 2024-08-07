@@ -76,7 +76,8 @@ $ $LMOD_CMD shell load moduleName > exec.sh
 - the spider cache generation doesn't work with Cray Module Layout.  Site plans to generate their own spiderT.lua files
 - Some issues were brought up:
   - is_loaded wasn't working as intended -> requested bug report.  Consider using depends_on()
-  - unsetting of alias didn't seem to work -> requested bug roport
+  - unsetting of alias didn't seem to work -> requested bug roport.
+  - A question about how execute{} calls are output -> requested bug report.
 
 ## Next meeting: Sept. 10th at 9:30 U.S. Central (14:30 UTC)
 
