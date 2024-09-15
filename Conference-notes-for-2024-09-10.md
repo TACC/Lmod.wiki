@@ -8,7 +8,7 @@
 - Q/A
 - A demo of new support hidden and forbidden modules
   - Branch IS690-hide now support hide{} and forbid{} functions
-  - hide{name="sn or fullName",kind="hidden or soft or hard",before="yyyy-mm-dd",after="yyyy-mm-dd",hidden_load=true,user={},group={},notuser={}, notgroup={} }
+  - hide{name="sn or fullName",kind="hidden or soft or hard",before="yyyy-mm-dd",after="yyyy-mm-dd",hidden_loaded=true,user={},group={},notuser={}, notgroup={} }
   - forbid{name="",before="",after="",message="", nearlymessage="",user/notuser={}, group/notgroup={}}
   - TCL .modulerc files support Tmod commands: module-hide, module-forbid
   - Releasing this branch now.
