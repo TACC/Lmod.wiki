@@ -53,4 +53,4 @@
 - support for Tcl 9.0?
     - may matter to Lmod, since it links to Tcl library
 - next meeting
-    - Tue 7 Nov 2024 at 15:30 UTC
+    - Tue 5 Nov 2024 at 15:30 UTC
