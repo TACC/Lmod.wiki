@@ -4,7 +4,7 @@ Lmod monthly meeting are usually held the 1st Tuesday of the month at 9:30 am US
 
 Next Meeting:
 
-    July, 1st, 2025
+    August 5th, 2025
 
 
 See Agenda link on the right side of this page to see what is being discussed at the next meeting.
