@@ -6,6 +6,9 @@ Next Meeting:
 
     April 7th, 2026
 
+Zoom link:
+     https://utexas.zoom.us/j/82658343352
+
 
 See Agenda link on the right side of this page to see what is being discussed at the next meeting.
 
