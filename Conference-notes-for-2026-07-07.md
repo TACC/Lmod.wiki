@@ -26,7 +26,6 @@ alias module 'set _gv=`gen_vars` && `env $_gv $LMOD_CMD tcsh \!*`'
  - Issue #830: Terse output show inherited modules
  - Issue #828: Help message when module loading fails
  - Issue #818: module virtual in testing phase
- - Issue 
 
 ## Next Meeting: August 4th
     
