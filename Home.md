@@ -4,7 +4,7 @@ Lmod monthly meeting are usually held the 1st Tuesday of the month at 9:30 am US
 
 Next Meeting:
 
-    August 4th
+    October 6th  (No Meeting in September)
 
 Zoom link:
      https://utexas.zoom.us/j/82658343352
